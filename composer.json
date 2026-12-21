@@ -6,7 +6,7 @@
 	"require": {
 		"php": ">=7.4",
 		"ext-tokenizer": "*",
-		"automattic/jetpack-connection": "^9.24.0-alpha",
+		"automattic/jetpack-connection": "^9.24.0",
 		"automattic/jetpack-constants": "^4.0.1",
 		"automattic/jetpack-ip": "^0.8.1",
 		"automattic/jetpack-status": "^7.1.4",
