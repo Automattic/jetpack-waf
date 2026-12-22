@@ -1,31 +1,43 @@
 {
 	"name": "automattic/jetpack-waf",
 	"description": "Tools to assist with the Jetpack Web Application Firewall",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
 		"ext-tokenizer": "*",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/jetpack-constants": "^4.0.1",
-		"automattic/jetpack-ip": "^0.8.1",
-		"automattic/jetpack-status": "^7.1.4",
+		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-constants": "^4.0.2-alpha",
+		"automattic/jetpack-ip": "^0.8.2-alpha",
+		"automattic/jetpack-status": "^7.1.5-alpha",
 		"wikimedia/aho-corasick": "^1.0"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
-		"files": [
-			"cli.php"
-		],
 		"classmap": [
 			"src/"
+		],
+		"files": [
+			"cli.php"
 		]
+	},
+	"extra": {
+		"branch-alias": {
+			"dev-trunk": "0.33.x-dev"
+		},
+		"changelogger": {
+			"link-template": "https://github.com/Automattic/jetpack-waf/compare/v${old}...v${new}"
+		},
+		"mirror-repo": "Automattic/jetpack-waf",
+		"textdomain": "jetpack-waf"
 	},
 	"scripts": {
 		"phpunit": [
@@ -43,17 +55,5 @@
 		"test-php-coverage": "tests/action-test-coverage.sh",
 		"test-php-integration": "phpunit-select-config tests/php/integration/phpunit.#.xml.dist --colors=always",
 		"test-php-unit": "phpunit-select-config tests/php/unit/phpunit.#.xml.dist --colors=always"
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
-	"extra": {
-		"mirror-repo": "Automattic/jetpack-waf",
-		"textdomain": "jetpack-waf",
-		"changelogger": {
-			"link-template": "https://github.com/Automattic/jetpack-waf/compare/v${old}...v${new}"
-		},
-		"branch-alias": {
-			"dev-trunk": "0.33.x-dev"
-		}
 	}
 }
